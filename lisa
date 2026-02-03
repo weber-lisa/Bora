@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bora Care Pretreatment Report</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+        }
+        body {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        .header-section {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+        .header-left, .header-right {
+            width: 48%;
+        }
+        .form-row {
+            margin-bottom: 8px;
+        }
+        .form-row label {
+            display: inline-block;
+        }
+        .underline {
+            border-bottom: 1px solid #000;
+            display: inline-block;
+            min-width: 150px;
+        }
+        .underline-short {
+            border-bottom: 1px solid #000;
+            display: inline-block;
+            min-width: 80px;
+        }
+        .underline-medium {
+            border-bottom: 1px solid #000;
+            display: inline-block;
+            min-width: 120px;
+        }
+        .section {
+            border-top: 2px solid #000;
+            padding-top: 10px;
+            margin-top: 15px;
+        }
+        .section-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .checkbox-group {
+            margin: 10px 0;
+        }
+        .checkbox-group label {
+            margin-right: 15px;
+        }
+        input[type="checkbox"] {
+            margin-right: 3px;
+            vertical-align: middle;
+        }
+        input[type="text"] {
+            border: none;
+            border-bottom: 1px solid #000;
+            outline: none;
+            width: 100px;
+            padding: 2px;
+        }
+        input.short {
+            width: 60px;
+        }
+        input.medium {
+            width: 100px;
+        }
+        input.long {
+            width: 200px;
+        }
+        input.extra-long {
+            width: 400px;
+        }
+        .calculation-row {
+            margin: 8px 0;
+            margin-left: 40px;
+        }
+        .total-row {
+            text-align: right;
+            margin: 10px 0;
+            padding-right: 50px;
+        }
+        .totals-section {
+            margin-top: 20px;
+        }
+        .notes-section {
+            margin-top: 20px;
+        }
+        .notes-section textarea {
+            width: 100%;
+            height: 80px;
+            border: 1px solid #000;
+        }
+        .footer-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Bora Care Pretreatment Report</h1>
+ 
+    <div class="header-section">
+        <div class="header-left">
+            <div class="form-row">
+                Date <input type="text" class="medium"> Technician <input type="text" class="long">
+            </div>
+            <div class="form-row">
+                Bill-to: <input type="text" class="extra-long">
+            </div>
+            <div class="form-row">
+                Service Address <input type="text" class="extra-long">
+            </div>
+            <div class="form-row">
+                City <input type="text" class="long"> St <input type="text" class="short"> Zip Code <input type="text" class="medium">
+            </div>
+            <div class="form-row">
+                Lot/Job# <input type="text" class="medium"> Job Name <input type="text" class="extra-long">
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="form-row">
+                <strong>DCA Name:</strong> George Bryce
+            </div>
+            <div class="form-row">
+                <input type="checkbox"> NC Lic # 1829PW &nbsp;&nbsp; <input type="checkbox"> SC Lic #CA015086
+            </div>
+            <div class="form-row">
+                <input type="checkbox"> Pretreat &nbsp;
+                <input type="checkbox"> Post Treat &nbsp;
+                <input type="checkbox"> Spot Treatment &nbsp;
+                <input type="checkbox"> Warranty Treatment
+            </div>
+            <div class="form-row">
+                Waiver Issued: <input type="checkbox"> Yes <input type="checkbox"> No
+            </div>
+        </div>
+    </div>
+ 
+    <div class="section">
+        <div class="section-title">Property Information</div>
+        <div class="checkbox-group">
+            <label><input type="checkbox"> House</label>
+            <label><input type="checkbox"> Condo</label>
+            <label><input type="checkbox"> Townhome</label>
+            <label><input type="checkbox"> Duplex</label>
+            <label><input type="checkbox"> Apartment</label>
+            <label><input type="checkbox"> Commercial Structure</label>
+            <label><input type="checkbox"> Addition/Renovation Only</label>
+        </div>
+        <div class="checkbox-group">
+            <label><input type="checkbox"> Crawl Space</label>
+            <label><input type="checkbox"> Slab</label>
+            <label><input type="checkbox"> Basement</label>
+            <label><input type="checkbox"> Garage</label>
+            <label><input type="checkbox"> Porch</label>
+            &nbsp;&nbsp;&nbsp; # of Levels <input type="text" class="short">
+        </div>
+        <div class="form-row">
+            Approximate sq ft of area to be treated <input type="text" class="medium">
+            &nbsp;&nbsp;&nbsp;
+            <label><input type="checkbox"> Includes Garage</label>
+            <label><input type="checkbox"> Excludes Garage</label>
+        </div>
+        <div class="form-row">
+            Approximate total sq ft of structure when finished <input type="text" class="medium">
+        </div>
+    </div>
+ 
+    <div class="section">
+        <div class="section-title">Slab Construction</div>
+        <div class="calculation-row">
+            Total Linear ft of all interior &amp; exterior stud walls on slab including garage = <input type="text" class="short"> / 200 = <input type="text" class="short"> gallons
+        </div>
+        <div class="calculation-row">
+            Total Linear ft of Exterior Sheeting (OSB) = <input type="text" class="short"> X 2 = <input type="text" class="short"> / 400 = <input type="text" class="short"> gallons
+        </div>
+        <div class="calculation-row">
+            Bath Traps (8-16 oz) &amp; Plumbing &amp; Electrical
+        </div>
+        <div class="total-row">
+            Total <input type="text" class="short"> gallons > <input type="text" class="short">
+        </div>
+    </div>
+ 
+    <div class="section">
+        <div class="section-title">Crawl Space</div>
+        <div class="calculation-row">
+            Total Linear ft of foundation wall = <input type="text" class="short"> / 200 = <input type="text" class="short"> gallons
+        </div>
+        <div class="calculation-row">
+            Total Linear ft of Band sill resting on foundation walls = <input type="text" class="short"> / 100 = <input type="text" class="short"> gallons
+        </div>
+        <div class="calculation-row">
+            # of piers <input type="text" class="short"> X 8 = <input type="text" class="short"> / 100 = <input type="text" class="short"> gallons
+        </div>
+        <div class="calculation-row">
+            # of piers <input type="text" class="short"> X 4 = <input type="text" class="short"> / 200 = <input type="text" class="short"> gallons
+        </div>
+        <div class="calculation-row">
+            Linear ft Exterior Sheeting (OSB) = <input type="text" class="short"> X 2 = <input type="text" class="short"> / 400 = <input type="text" class="short"> gallons
+        </div>
+        <div class="calculation-row">
+            Total Linear ft of all interior &amp; exterior stud walls on slab including garage = <input type="text" class="short"> / 200 = <input type="text" class="short"> gallons
+        </div>
+        <div class="total-row">
+            Total = <input type="text" class="short"> gallons > <input type="text" class="short">
+        </div>
+    </div>
+ 
+    <div class="section">
+        <div class="section-title">Basement</div>
+        <div class="calculation-row">
+            Total Linear ft of foundation wall = <input type="text" class="short"> / 200 = <input type="text" class="short"> gallons
+        </div>
+        <div class="calculation-row">
+            Total Linear ft of Band sill resting on foundation walls = <input type="text" class="short"> / 100 = <input type="text" class="short"> gallons
+        </div>
+        <div class="calculation-row">
+            # of piers <input type="text" class="short"> X 8 = <input type="text" class="short"> / 100 = <input type="text" class="short"> gallons
+        </div>
+        <div class="calculation-row">
+            # of piers <input type="text" class="short"> X 4 = <input type="text" class="short"> / 200 = <input type="text" class="short"> gallons
+        </div>
+        <div class="calculation-row">
+            Linear ft Exterior Sheeting (OSB) = <input type="text" class="short"> X 2 = <input type="text" class="short"> / 400 = <input type="text" class="short"> gallons
+        </div>
+        <div class="calculation-row">
+            Total Linear ft of all interior &amp; exterior stud walls on slab including garage = <input type="text" class="short"> / 200 = <input type="text" class="short"> gallons
+        </div>
+        <div class="calculation-row">
+            Total Linear ft of stud walls against masonry foundation wall = <input type="text" class="short"> / 50 = <input type="text" class="short"> gallons
+        </div>
+        <div class="calculation-row">
+            Bath Traps (8-16 oz) &amp; Plumbing &amp; Electrical
+        </div>
+        <div class="total-row">
+            Total <input type="text" class="short"> gallons > <input type="text" class="short">
+        </div>
+    </div>
+ 
+    <div class="section totals-section">
+        <div class="section-title">Totals</div>
+        <div class="form-row">
+            Chemical: <u>BoraCare</u> 23%
+            <span style="float: right; margin-right: 50px;">
+                <strong>Total # of gallons Used</strong> <input type="text" class="medium">
+            </span>
+        </div>
+        <div class="form-row">
+            <label><input type="checkbox"> Treatment Complete</label>
+            <label style="margin-left: 30px;"><input type="checkbox"> Treatment Not Complete</label>
+            <span style="float: right; margin-right: 50px;">
+                <strong>Amount of Concentrate Used</strong> <input type="text" class="medium">
+            </span>
+        </div>
+    </div>
+ 
+    <div class="section notes-section">
+        <div class="form-row">
+            <label>Areas Inaccessible for Treatment at this time:</label>
+        </div>
+        <textarea></textarea>
+    </div>
+ 
+</body>
+</html>
+ 
